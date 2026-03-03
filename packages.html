@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الحزم - فندق لوفينغ هومز</title>
+    <style>
+        body { font-family: 'Times New Roman', serif; line-height: 1.8; margin: 0; padding: 0; background: #1a1a1a; color: #e0e0e0; }
+        header { background: #111; border-bottom: 1px solid #c5a059; padding: 40px 0; text-align: center; }
+        nav { background: #111; padding: 15px 0; text-align: center; border-bottom: 1px solid #333; position: sticky; top: 0; z-index: 1000; }
+        nav a { margin: 0 20px; text-decoration: none; color: #c5a059; font-weight: bold; }
+        .container { max-width: 1100px; margin: 50px auto; padding: 0 20px; }
+        .page-image { width: 100%; height: 400px; object-fit: cover; border-bottom: 3px solid #c5a059; margin-bottom: 40px; border-radius: 4px; }
+        .package-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .package-card { background: #222; border: 1px solid #333; padding: 25px; border-radius: 8px; border-top: 5px solid #c5a059; transition: 0.3s; }
+        .package-card:hover { transform: translateY(-5px); background: #2a2a2a; }
+        .package-title { color: #c5a059; font-size: 1.4em; font-weight: bold; margin-bottom: 15px; display: block; border-bottom: 1px solid #333; padding-bottom: 10px; }
+        p { text-align: justify; color: #bbb; }
+    </style>
+</head>
+<body>
+    <header><h1>باقات الإقامة</h1></header>
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="facilities.html">المرافق</a>
+        <a href="packages.html">الحزم</a>
+        <a href="contact.html">اتصل بنا</a>
+    </nav>
+    <div class="container">
+        <img src="https://png.pngtree.com/thumb_back/fh260/background/20210907/pngtree-cute-dogs-small-animals-pets-animals-pictures-image_810238.jpg" alt="باقات الكلاب" class="page-image">
+        
+        <div class="package-grid">
+            <div class="package-card">
+                <span class="package-title">الحزمة المميزة</span>
+                <p>تعتبر الحزمة المميزة الخيار الأمثل لأصحاب الكلاب الذين يبحثون عن أعلى مستويات التدليل والتواصل. تشتمل هذه الحزمة على المشي أربع مرات يومياً أو ممارسة أربعة أنشطة بدنية مختلفة لضمان استهلاك طاقة الكلب بشكل صحي ومتوازن. يحصل الكلب في هذه الحزمة على مساحة عشب خاصة وتحديثات يومية تتضمن صوراً وفيديوهات ترسل للمالك مباشرة.</p>
+            </div>
+            <div class="package-card">
+                <span class="package-title">الحزمة الكلاسيكية</span>
+                <p>صممت الحزمة الكلاسيكية لتوفير توازن مثالي بين النشاط والاسترخاء، وهي تتضمن المشي ثلاث مرات يومياً أو ممارسة ثلاثة أنشطة في حظيرة اللعب الداخلية الواسعة. تشمل هذه الباقة أيضاً جلسة حلاقة وتنظيف احترافية لضمان عودة الكلب إلى منزله في أفضل حالة مظهرية وصحية.</p>
+            </div>
+            <div class="package-card">
+                <span class="package-title">حزمة اليوم الواحد</span>
+                <p>مخصصة للزيارات القصيرة والنشاط البدني السريع، حيث تمنح الكلب فرصة المشي مرتين يومياً واستخدام منطقة اللعب الخارجية المجهزة بمسارات الرشاقة المتنوعة. تتيح هذه الحزمة للكلاب ممارسة سلوكياتها الطبيعية مثل حفر الحفر في المناطق الرملية المخصصة لذلك تحت إشراف المراقبين.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
